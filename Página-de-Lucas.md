@@ -6,4 +6,4 @@ Este es en enlace de [mi página](https://github.com/vitojph/2016lmweb/wiki/Pág
 
 ![el mineralismooo](http://laregledujeu.org/files/2013/08/Fernando-Arrabal_Les-aventures-de-la-verite.jpg)
 
-Yo como pequeño: [yo](https://i.ytimg.com/vi/MVlfgMrgAZI/maxresdefault.jpg)
+Yo como pequeño Lucas I am your father: ![yo](https://i.ytimg.com/vi/MVlfgMrgAZI/maxresdefault.jpg)
