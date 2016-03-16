@@ -12,3 +12,10 @@
   1. lechuga
   2. brécol
   3. calabaza
+
+##Tablas.
+
+| Día | Hora de inicio | Hora de fin |
+|-----|----------------|-------------|
+|sábado|10.00 | 12.00|
+|domingo|12.00| 13.00|
