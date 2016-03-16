@@ -11,7 +11,7 @@ Yo como pequeño Lucas I am your father: ![yo](https://i.ytimg.com/vi/MVlfgMrgAZ
 ##Tablas
 
 |Nombre    | Apellidos|Edad     |Teléfono   | 
-|----------|----------|---------|-----------| 
+|----------|----------|:-------:|-----------| 
 |Pepe      | Sanchez  | 23      | 382597957 |
 |Pepe      | Sanchez  | 23      | 382597957 |
 |Pepe      | Sanchez  | 23      | 382597957 |
