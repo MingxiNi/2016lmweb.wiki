@@ -1,5 +1,5 @@
 # Esta es mi página personal
 
-¡Hola! **Bienvenidos**. Puedes entrar a mi págaina [por aquí](https://github.com/vitojph/2016lmweb/wiki)
+¡Hola! **Bienvenidos**. Puedes entrar a la págaina web de mi universidad [por aquí](https://www.ucm.es)
 
  
