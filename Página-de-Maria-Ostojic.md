@@ -4,8 +4,8 @@
 
 Mi lista de compra:
 
--tomates
--pimientos
-  -verdes
-  -rojos
--lechugas
+- tomates
+- pimientos
+  - verdes
+  - rojos
+- lechugas
