@@ -6,12 +6,12 @@
 ##Lista Compra.
 
  - carne
-  1. pavo
-  2. ternera
+  - pavo
+  - ternera
  - verdura
-  1. lechuga
-  2. brécol
-  3. calabaza
+  - lechuga
+  - brécol
+  - calabaza
 
 ##Tablas.
 
