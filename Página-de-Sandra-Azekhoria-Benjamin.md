@@ -7,3 +7,10 @@ Tambien puedes visitar esta página muy interesante [por aqui](https://www.youtu
 # Imagenes
 
 ![imagen](http://styletitude.com/wp-content/uploads/2015/08/Kimono-31-400x600.jpg)
+
+## Tablas
+
+| Dia   | Hora | Año |
+|-------|------|-----|
+| lunes | 01:20| 1200|
+| Martes| 20:12| 1991|
