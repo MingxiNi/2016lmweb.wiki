@@ -28,7 +28,7 @@ También sin numerar
 ## Una tabla
 
 |Nombre|Apellido|Edad|
-|------|------|------|
+|:------:|:------:|:------:|
 |Andrés|Pérez|14|
 |María|García|25|
 
