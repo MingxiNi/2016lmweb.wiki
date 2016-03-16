@@ -4,8 +4,9 @@
 
 >Voy a ser vendedor de Klav Kalash
 
-El de abajo es mi perro
-![mi perro](http://www.perrospug.net/wp-content/uploads/2015/09/R-Pug2.jpg)
+
+![mi perro](http://www.perrospug.net/wp-content/uploads/2015/09/R-Pug2.jpg) Mi perro
+
 
 Cosas que haré hoy:
 - Dormir
