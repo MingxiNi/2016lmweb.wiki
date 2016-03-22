@@ -16,3 +16,15 @@
      2.  ante oraciones consecutivas introducidas por conque, así que, de manera que, etc.;
      3.  ante oraciones causales lógicas o explicativas, también llamadas «de la enunciación». Por el contrario, las causales puras o reales, también llamadas «del enunciado», no se introducen mediante coma;
      4.  para separar los dos términos de la construcción copulativa intensiva no solo..., sino (también)..
+
+
+# Usos incorrectos:
+
+1. Entre el sujeto y el verbo de una oración, incluso cuando el sujeto está compuesto de varios elementos separados por comas. Cuando el sujeto es largo, suele hacerse oralmente una pausa antes del comienzo del predicado, pero esta pausa no debe marcarse gráficamente mediante coma.
+
+2. Dos son las excepciones a esta regla: 
+                                                                                   
+|cuando el sujeto es una enumeración que se cierra con etcétera;|                                                                                                             
+|cuando después del sujeto se abre un inciso.                   |      
+                                                                                                                                                                            
+3. Delante de la conjunción que cuando esta tiene sentido consecutivo y va precedida, inmediatamente o no, de tan(to) o tal.
