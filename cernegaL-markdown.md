@@ -24,3 +24,6 @@
 |**cuando después del sujeto se abre un inciso.**                     |      
 
 Para más información, visita la página <http://www.rae.es/diccionario-panhispanico-de-dudas/articulos-tematicos>
+
+
+![cortesía de](http://espanaspain.files.wordpress.com/2013/01/rae-mujeres.jpg)
