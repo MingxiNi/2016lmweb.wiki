@@ -27,3 +27,6 @@ Para más información, visita la página <http://www.rae.es/diccionario-panhisp
 
 
 ![cortesía de](http://espanaspain.files.wordpress.com/2013/01/rae-mujeres.jpg)
+
+
+Esta es mi práctica 2 de LMWeb 2016. Lía Cernega
