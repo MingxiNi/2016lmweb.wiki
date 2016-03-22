@@ -24,7 +24,8 @@
 
 2. Dos son las excepciones a esta regla: 
                                                                                    
-|cuando el sujeto es una enumeración que se cierra con etcétera;|                                                                                                             
-|cuando después del sujeto se abre un inciso.                   |      
+|**cuando el sujeto es una enumeración que se cierra con etcétera** | 
+|-------------------------------------------------------------------|                                                                                                             
+|**cuando después del sujeto se abre un inciso.**                   |      
                                                                                                                                                                             
 3. Delante de la conjunción que cuando esta tiene sentido consecutivo y va precedida, inmediatamente o no, de tan(to) o tal.
