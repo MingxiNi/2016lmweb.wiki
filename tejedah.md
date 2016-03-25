@@ -28,3 +28,5 @@ Ha renunciado, en parte, a los esquemas formales y los ha subordinado a los cont
 - Fernández Pérez, Milagros (1999): “La Lingüística en la actualidad”. En Introducción a la Lingüística. Barcelona: Ariel, págs. 229-263.
 - Payrató, Lluís (1998): “El placer de las intersecciones”. En De profesión lingüista. Panorama de la lingüística aplicada. Barcelona: Ariel, págs. 76-123.
 -”Lingüística”. Wikipedia (http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica).
+
+## Esta es mi práctica 2 de LMWeb 2016
