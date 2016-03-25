@@ -39,3 +39,18 @@ Este texto contiene un [enlace a la web de wordpress/juegosVerbales](https://eba
 * **Juegos lingüísticos escritos** 
 
 Este texto contiene un [enlace a la web de wordpress/juegosEscritos](https://ebamiren.files.wordpress.com/2011/02/juegos-escritos.pdf)
+
+
+![Juegos en grupo](http://www.tafadycursos.com/imagenes/1/tipos-dinamicas-grupos.jpg)
+
+Ejemplos de juegos en [la web de Slideshare/juegos](http://es.slideshare.net/sangelen/juegos-5775820)
+
+El concepto de juego lingüístico es el más ambiguo y el que esconde una mayor variedad de ejercicios, que pueden ir desde los juegos tradicionales, a los que jugábamos cuando éramos pequeños, (trabalenguas, Antón Pirulero, adivinanzas, adivinar personajes, palabras encadenadas, etc.), hasta otras propuestas más modernas y sofisticadas (juegos psicológicos, de lógica, pasatiempos, etc.).  Las características básicas de un juego son:
+
++ Tienen un componente lúdico y motivador importante.
+
++ Los alumnos se implican activamente.
+
++  Hay una tarea por realizar o por resolver: competición, hueco de información, un problema, etc.
+
+![juegos de lenguaje](http://images.slideplayer.es/2/162677/slides/slide_12.jpg)
