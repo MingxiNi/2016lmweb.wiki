@@ -1,5 +1,6 @@
 # INTRODUCCIÓN          
 ***     
+![SIGNO DE SAUSSURE](https://upload.wikimedia.org/wikipedia/commons/3/3e/Signo_linguistico.jpg)
 El objetivo de la lingüística teórica es la construcción de una teoría general de la estructura de las lenguas naturales y del sistema cognitivo que la hace posible, su objetivo es describir las lenguas caracterizando el conocimiento tácito que los hablantes de las mismas tienen y determinar cómo estos las adquieren. Sin embargo, el objetivo de la lingüística aplicada es el estudio de la adquisición del lenguaje y la aplicación del estudio científico de la lengua a una variedad de tareas básicas como la elaboración de métodos mejorados de enseñanza de idiomas.
 # ENSEÑANZA DE LENGUAS
 ***
