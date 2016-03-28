@@ -1,17 +1,6 @@
-# Esta será mi página personal
+# Las lenguas amenazadas
 
-Soy **Lucas** OH YEAH!
-Este es en enlace de [mi página](https://github.com/vitojph/2016lmweb/wiki/Página-de-Lucas)
+## ¿Qué es una lengua amenazada?
 
-
-![el mineralismooo](http://laregledujeu.org/files/2013/08/Fernando-Arrabal_Les-aventures-de-la-verite.jpg)
-
-Yo como pequeño Lucas I am your father: ![yo](https://i.ytimg.com/vi/MVlfgMrgAZI/maxresdefault.jpg)
-
-##Tablas
-
-|Nombre    | Apellidos|Edad     |Teléfono   | 
-|----------|----------|:-------:|-----------| 
-|Pepe      | Sanchez  | 23      | 382597957 |
-|Pepe      | Sanchez  | 23      | 382597957 |
-|Pepe      | Sanchez  | 23      | 382597957 |
+La terminología lingüística —especialmente la histórica— es con frecuencia antropomórfica. Podemos hablar de familias lingüísticas, lenguas ancestrales, descendientes, relación genética, etcétera; y parece que nadie duda que las lenguas *nacen, viven y mueren*.
+Es evidente que el uso de estos términos es metafórico, pero tiene el riesgo de hacernos creer que, realmente, las lenguas ***nacen*** y ***mueren*** e, incluso, que se ***reproducen.***
