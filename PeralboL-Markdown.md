@@ -14,6 +14,24 @@ Es muy distinta, por ejemplo, la desaparición del [dálmata](https://es.wikiped
 Por eso, cuando hablamos de «lenguas amenazadas», nos referimos en realidad a pueblos amenazados, comunidades que han sufrido la agresión de otras más fuertes en lo social, político o cultural, o en cualquier otro aspecto que les permita ejercer su presión contra comunidades más débiles. El paso previo a la sustitución debe ser, necesariamente, el bilingüismo de la comunidad —nadie puede abandonar una lengua si no dispone de otra para comunicarse—, pero aun cuando una comunidad bilingüe pueda permanecer así durante un número indeterminado de años, el bilingüismo social sólo necesita de un pequeño empujón para pasar al monolingüismo dominante.
 
 
+### Clasificación de las lenguas según número de hablantes
+
+Según el grado de vitalidad encontramos los siguientes estados:
+
+- No corre peligro, grado 5. La lengua es utilizada por todos los grupos de edad,
+incluidos los niños. 
+- Vulnerable, grado 4. La lengua es utilizada por algunos niños en todos los
+ámbitos, y por todos los niños en ámbitos restringidos. 
+- Claramente en peligro, grado 3. La lengua es utilizada sobre todo por la generación parental
+para arriba. 
+- Seriamente en peligro, grado 2. La lengua es utilizada sobre todo por la generación de los
+abuelos para arriba. 
+- En situación crítica, grado 1. La lengua es utilizada por muy pocos hablantes,
+fundamentalmente de la generación de los bisabuelos. 
+- Extinta, grado 0. Ya no quedan hablantes.
+
+
+
 ### Ejemplo lenguas amenazadas
 
 |Nombre   |País     |Nº hablantes|
