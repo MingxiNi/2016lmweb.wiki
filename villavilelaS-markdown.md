@@ -47,4 +47,47 @@ El **periodo** es el tiempo en que una partícula de un medio emplea en completa
 - La *velocidad* de una onda es la distancia recorrida por un punto dado de la misma en un determinado periodo de tiempo.
 - La **frecuencia** se refiere al numero de *ciclos por segundo*; la **velocidad** corresponde al número de *metros por segundo*.
 
+##**Anatomía de una onda: Ondas Complejas**
 
+####*Superposición de ondas*
+Es la creación de ondas periódicas complejas.
+
+![Superposición de ondas](http://www.eumus.edu.uy/docentes/maggiolo/acuapu/img/sup05.jpg)
+
+####*Interferencia de ondas*
+Cuando dos ondas se interfieren, el desplazamiento resultante del medio en cualquier punto será la suma algebraica de los desplazamientos de las ondas individuales en ese mismo punto.
+Cada punto donde se unen las ondas se llama **nodo**, las cimas o los valles se denominan **antinodos**
+
+![Onda constructiva y destructiva](http://image.slidesharecdn.com/fenomenosondulatoriosrfdp-111021235951-phpapp02/95/fenomenos-ondulatorios-rfdp-13-728.jpg?cb=1319241624)
+
+|**Desplazamiento onda 1**|**Desplazamiento onda 2**|**Resultado**|
+|:------------------------|-------------------------|------------:|
+|+1 cima                  |+1 cima                  |+2           |
+|-1 valle                 |-1 valle                 |-2           |
+|+1 cima                  |-1 valle                 |0            |
+|+1 cima                  |-2 valle                 |-1           |
+|+2 cima                  |-1 valle                 |+1           |
+
+####**Estructura de ondas estacionarias**
+Una *estructura de onda estacionaria* es una estructura vibratoria creada en el interior de un medio cuando lafrecuencia de vibración  de la fuente provoca ondas reflejadas desde un extremo del medio que interfieren con ondas indicentes de la fuente, de tal manera que hay puntos específicos a lo largo del medio que no presentan ningún desplazamiento.
+
+- Una *estructura de ondas estacionarias* es un fenómeno de **interferencia**.
+- No son **ondas**, sino estructuras que resultan de la presencia de dos o más ondas de la misma frecuencia que viajan en direcciones opuestas.
+- Los puntos donde se produce la **interferencia destructiva** se denominan **nodos**.
+- Los puntos donde se produce la **interferencia constructiva** se denominan **antinodos**.
+
+![Nodos y Antinodos](http://4.bp.blogspot.com/_RcKk3Kz1KgY/TJFCJb4_A8I/AAAAAAAAAAM/xRKH8HKokwg/s320/onda1.gif)
+
+- Cada **frecuencia** de vibración está asociada con una estructura de onda estacionaria.
+- Esas **frecuencias** y sus estructuras de ondas estacionarias se denominan **armónicos**: primer armónico, segundo armónico, tercer armónico...etc.
+- La frecuencia de cada **armónico** está relacionada matemáticamente con la frecuencia del **primer armónico** y es, por tanto, predecible.
+
+|**Armónico**|**Nodos**|**Antinodos**|
+|:-----------|---------|------------:|
+|      1     |    2    |      1      |
+|      2     |    3    |      2      |
+|      3     |    4    |      3      |
+|      4     |    5    |      4      |
+|      5     |    6    |      5      |
+|      6     |    7    |      6      |
+|      N     |   N+1   |      n      |
