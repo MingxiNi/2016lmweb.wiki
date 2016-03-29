@@ -35,7 +35,7 @@ fundamentalmente de la generación de los bisabuelos.
 ### Ejemplo lenguas amenazadas
 
 |Nombre   |País     |Nº hablantes|
-|---------|:-------:|------------|
+|---------|:-------:|-----------:|
 |Tidikelt |Argelia  |1000        |
 |Moghol|Afganistán|2000|
 |Samre |Camboya| 30|
