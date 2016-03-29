@@ -1,4 +1,4 @@
-#**ANÁLISIS DE LOS MODELOS DEL FONICO**
+#**ANÁLISIS DE LOS MODELOS DEL FÓNICO**
 *(Mis apuntes de la asignatura)*.
 
 Comenzamos diciendo que **el sonido** es el sustento de la *fonética* y la *fonología*. El sustento está en las **ondas**. 
@@ -11,7 +11,7 @@ la dirección en que se mueven las ondas es **la vibración de la fuente**.
 Una onda, en términos más exactos es una perturbación que se desplaza a través de un medio desde un lugar a otro.
 
 - **Onda longitudinal**
-En una onda longitudinal las particulas se desplazan paralelamente en la misma dirección en que se mueve la onda (sonido).
+En una onda longitudinal las partÍculas se desplazan paralelamente en la misma dirección en que se mueve la onda (sonido).
 
 **1.** Cuando se hace vibrar repetidamente el primer anillo hacia delante y hacia atrás, se crea una perturbación que se desplaza a través del muelle, de un extremo a otro.
 
@@ -27,7 +27,7 @@ En una onda transversal, las partículas se desplazan perpendicularmente a la di
 ##Conceptos básicos
 
 ####**Longitud de onda**
-La **longitud de onda** es el máximo desplazamiento de una partícula desde su posición de reposo. Puede medirse en lasondas transversales como la distancia de **cima** a cima o de **valle** a valle.
+La **longitud de onda** es el máximo desplazamiento de una partícula desde su posición de reposo. Puede medirse en las ondas transversales como la distancia de **cima** a cima o de **valle** a valle.
 En las ondas longitudinales no existen ni cimas ni valles, por lo tanto, la longitud de onda se obtiene midiendo la distancia de una [**Compresión**](https://es.wikipedia.org/wiki/Presi%C3%B3n) a la siguiente o de una [**Rarefacción**](https://es.wikipedia.org/wiki/Rarefacci%C3%B3n) a la siguiente.
 
 ####**Amplitud de onda**
@@ -35,7 +35,7 @@ La **amplitud de una onda** es el máximo desplazamiento de una *partícula* des
 
 ####**Frecuencia**
 La **frecuencia** es el numero de ciclos de vibración de un medio por unidad de tiempo. La unida de frecuencia es el hercio **(Hz)**.
-#####**1 Herzio = 1 ciclo por segundo**
+#####**1 Hercio = 1 ciclo por segundo**
 
 ####**Periodo**
 El **periodo** es el tiempo en que una partícula de un medio emplea en completar un ciclo **(T)**. La frecuencia habla de ciclos por segundo, sin embargo, el periodo habla de segundos por ciclo. 
@@ -69,7 +69,7 @@ Cada punto donde se unen las ondas se llama **nodo**, las cimas o los valles se 
 |+2 cima                  |-1 valle                 |+1           |
 
 ####**Estructura de ondas estacionarias**
-Una *estructura de onda estacionaria* es una estructura vibratoria creada en el interior de un medio cuando lafrecuencia de vibración  de la fuente provoca ondas reflejadas desde un extremo del medio que interfieren con ondas indicentes de la fuente, de tal manera que hay puntos específicos a lo largo del medio que no presentan ningún desplazamiento.
+Una *estructura de onda estacionaria* es una estructura vibratoria creada en el interior de un medio cuando la frecuencia de vibración  de la fuente provoca ondas reflejadas desde un extremo del medio que interfieren con ondas incidentes de la fuente, de tal manera que hay puntos específicos a lo largo del medio que no presentan ningún desplazamiento.
 
 - Una *estructura de ondas estacionarias* es un fenómeno de **interferencia**.
 - No son **ondas**, sino estructuras que resultan de la presencia de dos o más ondas de la misma frecuencia que viajan en direcciones opuestas.
