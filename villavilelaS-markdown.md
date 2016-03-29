@@ -1,5 +1,5 @@
 #**ANÁLISIS DE LOS MODELOS DEL FÓNICO**
-*(Mis apuntes de la asignatura)*.
+*(Mis apuntes de la asignatura)*
 
 Comenzamos diciendo que **el sonido** es el sustento de la *fonética* y la *fonología*. El sustento está en las **ondas**. 
 Hay dos tipos fundamentales de ondas: **ondas longitudinales**, **ondas transversales**. 
