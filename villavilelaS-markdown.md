@@ -11,7 +11,7 @@ la dirección en que se mueven las ondas es **la vibración de la fuente**.
 Una onda, en términos más exactos es una perturbación que se desplaza a través de un medio desde un lugar a otro.
 
 - **Onda longitudinal**
-En una onda longitudinal las partÍculas se desplazan paralelamente en la misma dirección en que se mueve la onda (sonido).
+En una onda longitudinal las partículas se desplazan paralelamente en la misma dirección en que se mueve la onda (sonido).
 
 **1.** Cuando se hace vibrar repetidamente el primer anillo hacia delante y hacia atrás, se crea una perturbación que se desplaza a través del muelle, de un extremo a otro.
 
