@@ -62,6 +62,4 @@ Una vez obtenidos los resultados se analizan según la siguiente fórmula:
 
 De este manera, las palabras que son producidas por un mayor numero de informantes, y en primeras posiciones son las que pasan a formar parte del léxico disponible de ese grupo concreto de hablantes.
 
-
-
-
+    Esta es mi práctica 2 de LMWeb 2016
