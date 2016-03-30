@@ -1,9 +1,9 @@
 # **La Disponibilidad léxica**
 
 
-1. ¿Qué es?
-2. Origen
-3. Metodología
+1. [¿Qué es?](https://github.com/vitojph/2016lmweb/wiki/P%C3%A1gina-de-Bel%C3%A9n-Ag%C3%BCera#1-qu%C3%A9-es)
+2. [Origen](https://github.com/vitojph/2016lmweb/wiki/P%C3%A1gina-de-Bel%C3%A9n-Ag%C3%BCera#2-origen)
+3. [Metodología] (https://github.com/vitojph/2016lmweb/wiki/P%C3%A1gina-de-Bel%C3%A9n-Ag%C3%BCera#3-metodolog%C3%ADa)
 
 ## 1. ¿Qué es? 
 
@@ -60,7 +60,7 @@ Una vez obtenidos los resultados se analizan según la siguiente fórmula:
 
 ![FórmulaDL](https://www.um.es/tonosdigital/znum26/secciones/estudios-17-lopez_y_perez_lexico_mexico_archivos/image002.png)
 
-De este manera, las palabras que son producidas por un mayor numero de informantes, y en primeras posiciones son las que pasan a formar parte del léxico disponible de un grupo concreto de hablantes.
+De este manera, las palabras que son producidas por un mayor numero de informantes, y en primeras posiciones son las que pasan a formar parte del léxico disponible de ese grupo concreto de hablantes.
 
 
 
