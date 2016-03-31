@@ -15,19 +15,19 @@ Debido a que el sur de España fue el epicentro de la dominación musulmana, la 
 
 |LETRA|TRANSCRIPCIÓN|ESCRITURA|
 |:--------|:--------:|----------:|
-|ا|ā / â|![A](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/1_%EF%BA%8D_%27%C3%A1lif.gif/30px-1_%EF%BA%8D_%27%C3%A1lif.gif)|
-|ب||![B](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Lettre_2_%EF%BA%8F_b%C3%A2%27.gif/30px-Lettre_2_%EF%BA%8F_b%C3%A2%27.gif)|
-|ت||![T](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Lettre_3_%EF%BA%95_t%C3%A2%27.gif/30px-Lettre_3_%EF%BA%95_t%C3%A2%27.gif)|
-|ث|   |![Z](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Lettre_4_%E1%B9%AF%C3%A2%27.gif/30px-Lettre_4_%E1%B9%AF%C3%A2%27.gif)|
-|ج|   |![Y](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Lettre_5_j%C3%AEm.gif/30px-Lettre_5_j%C3%AEm.gif)|
-|ح|  |![J](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Lettre_6_%E1%B8%A5%C3%A2%27.gif/30px-Lettre_6_%E1%B8%A5%C3%A2%27.gif)|
-|خ|  |![J](https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Lettre_7_%E1%B8%AB%C3%A2%27.gif/30px-Lettre_7_%E1%B8%AB%C3%A2%27.gif)|
-|د|  |![D](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Lettre_8.gif/30px-Lettre_8.gif)|
-|ذ|  |![DZ](https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Lettre_9_%E1%B8%8F%C3%A2l.gif/30px-Lettre_9_%E1%B8%8F%C3%A2l.gif)|
-|ر|  |![R](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Lettre_10_r%C3%A2%27.gif/30px-Lettre_10_r%C3%A2%27.gif)|
-|ز|  |![Z](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Lettre_11_z%C3%A2y.gif/30px-Lettre_11_z%C3%A2y.gif)|
-|س|  |![S](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Lettre_12_s%C4%ABn.gif/30px-Lettre_12_s%C4%ABn.gif)|
-|ش|  |![SH](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Lettre_13_%C5%A1%C3%AEn.gif/30px-Lettre_13_%C5%A1%C3%AEn.gif)|
+|ا|ā / â|![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/1_%EF%BA%8D_%27%C3%A1lif.gif/30px-1_%EF%BA%8D_%27%C3%A1lif.gif)|
+|ب||![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Lettre_2_%EF%BA%8F_b%C3%A2%27.gif/30px-Lettre_2_%EF%BA%8F_b%C3%A2%27.gif)|
+|ت||![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Lettre_3_%EF%BA%95_t%C3%A2%27.gif/30px-Lettre_3_%EF%BA%95_t%C3%A2%27.gif)|
+|ث|   |![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Lettre_4_%E1%B9%AF%C3%A2%27.gif/30px-Lettre_4_%E1%B9%AF%C3%A2%27.gif)|
+|ج|   |![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Lettre_5_j%C3%AEm.gif/30px-Lettre_5_j%C3%AEm.gif)|
+|ح|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Lettre_6_%E1%B8%A5%C3%A2%27.gif/30px-Lettre_6_%E1%B8%A5%C3%A2%27.gif)|
+|خ|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Lettre_7_%E1%B8%AB%C3%A2%27.gif/30px-Lettre_7_%E1%B8%AB%C3%A2%27.gif)|
+|د|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Lettre_8.gif/30px-Lettre_8.gif)|
+|ذ|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Lettre_9_%E1%B8%8F%C3%A2l.gif/30px-Lettre_9_%E1%B8%8F%C3%A2l.gif)|
+|ر|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Lettre_10_r%C3%A2%27.gif/30px-Lettre_10_r%C3%A2%27.gif)|
+|ز|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Lettre_11_z%C3%A2y.gif/30px-Lettre_11_z%C3%A2y.gif)|
+|س|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Lettre_12_s%C4%ABn.gif/30px-Lettre_12_s%C4%ABn.gif)|
+|ش|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Lettre_13_%C5%A1%C3%AEn.gif/30px-Lettre_13_%C5%A1%C3%AEn.gif)|
 |ص|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Lettre_14_%E1%B9%A3%C3%A2d.gif/30px-Lettre_14_%E1%B9%A3%C3%A2d.gif)|
 |ض|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Lettre_15_%E1%B8%8D%C3%A2d.gif/30px-Lettre_15_%E1%B8%8D%C3%A2d.gif)|
 |ط|  |![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Lettre_16_t%C3%A2%27.gif/30px-Lettre_16_t%C3%A2%27.gif)|
