@@ -6,4 +6,5 @@
 
      ###La _fonología_, por el contrario, examina cómo funcionan los sonidos en las lenguas, o sea, cómo se organizan los sonidos, qué relaciones se determinan entre ellos y cómo se comportan los sistemas de cada lengua. 
 
-   
+'El AFI (Alfabeto Fonético Internacional) es el nombre que recibe el sistema de transcripción fonética. Su uso extenso se hace considerable, ya que sustenta la mayor antigüedad como instrumento para transcripciones de cualquier lengua y, de este mismo modo, en las lenguas de habla hispana.  Se toma una base como origen de pronunciación el español tradicional (península central), septentrional  (norte); así como de las mayores variantes diatópicas (Andalucía, Islas Baleares, Islas Canarias). '
+![AFI](C:\Documents and Settings\LINOPC\Mis documentos\GLORY_DISCO D_\2º. UCM Lingüística\TECNOLOGÍAS WEB _ VICTOR PEINADO)
