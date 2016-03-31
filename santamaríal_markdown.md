@@ -15,6 +15,14 @@ Según una concepción tradicional de la gramática, **al estudiar cualquier len
 
 - ***Forma de las palabras***:La `morfología`estudia las formas que tienen las palabras. El término *morfología* aparece por primera vez en el siglo XIX.
 
+## Morfología
+
+La **morfología** recubre dos grandes zonas de estudio, ambas con considerable amplitud:
+
+1. ***La que se ocupa de las unidades que constituyen las palabras***: Esas *unidades* son los morfemas. Esta rama hace inventario de los morfemas que constituyen el español, explica el significado de cada uno de ellos, etc.
+2. ***La que se ocupa de precisar las clases de palabras***: Se encarga de definir las propiedades de cada clase de palabra. No se puede decir nada desde el punto de vista morfológico de las palabras invariables, solo podemos estudiar las variables.
+
+
 
 
 
