@@ -13,23 +13,33 @@ Debido a que el sur de España fue el epicentro de la dominación musulmana, la 
 
 
 
-|LETRA|PRONUNCIACIÓN|
-|:-------:|:--------:|
-|heiii|lkasjdlkj|
-||
-||
-||
-||
-||
-||
-||
-||
-||
-||
-||
-
-
-
-
-
-
+|LETRA|TRANSCRIPCIÓN|ESCRITURA|
+|:--------|:--------:|----------:|
+|ا|ā / â|![A](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/1_%EF%BA%8D_%27%C3%A1lif.gif/30px-1_%EF%BA%8D_%27%C3%A1lif.gif)|
+|ب||![B](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Lettre_2_%EF%BA%8F_b%C3%A2%27.gif/30px-Lettre_2_%EF%BA%8F_b%C3%A2%27.gif)|
+|ت||![T](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Lettre_3_%EF%BA%95_t%C3%A2%27.gif/30px-Lettre_3_%EF%BA%95_t%C3%A2%27.gif)|
+|ث|
+|ج|
+|ح|
+|خ|
+|د|
+|ذ|
+|ر|
+|ز|
+|س|
+|ش|
+|ص|
+|ض|
+|ط|
+|ظ|
+|ع|
+|غ|
+|ف|
+|ق|
+|ك|
+|ل|
+|م|
+|ن|
+|ه|
+|و|
+|ي|
