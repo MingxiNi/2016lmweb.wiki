@@ -8,3 +8,7 @@
 
 'El AFI (Alfabeto Fonético Internacional) es el nombre que recibe el sistema de transcripción fonética. Su uso extenso se hace considerable, ya que sustenta la mayor antigüedad como instrumento para transcripciones de cualquier lengua y, de este mismo modo, en las lenguas de habla hispana.  Se toma una base como origen de pronunciación el español tradicional (península central), septentrional  (norte); así como de las mayores variantes diatópicas (Andalucía, Islas Baleares, Islas Canarias). '
 ![AFI](C:\Documents and Settings\LINOPC\Mis documentos\GLORY_DISCO D_\2º. UCM Lingüística\TECNOLOGÍAS WEB _ VICTOR PEINADO)
+
+     Presentan diferencias notorias el cuadro fónico de los [sonidos del español](http://liceu.uab.es/~joaquim/phonetics/fon_esp/fonetica_espanol_segmental.html)
+
+Navarro Tomás, T. (1991 [1918])
