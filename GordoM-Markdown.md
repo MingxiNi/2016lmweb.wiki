@@ -52,3 +52,8 @@ autoorganizados. Es imprescindible replantear las relaciones entre lo cognitivo 
 **variedad lingüística** debe verse en términos semejantes a como se ve la **variedad biológica**. La
 variedad no es un problema, sino el rasgo fundamental del lenguaje: *el punto de partida*.
 
+###Conclusión
+Es preciso pararse de vez en cuando a replantear lo que hacemos en vez de dejarnos llevar por la
+corriente del estudio *“tradicional”* del lenguaje. Un planteamiento **tipológico** es imprescindible para
+cualquier estudio lingüístico, incluso para la gramática de una lengua determinada.
+
