@@ -35,3 +35,20 @@ a la actividad exteriorizada de la mente.
 En el lenguaje, no tenemos acceso a las estructuras, el *“funcionamiento interno”*, sino a los
 **enunciados**, las exteriorizaciones de esa actividad cognitiva interna, de esas **estructuras internas**.
 
+##Enacciones lingüísticas
+Lo que tenemos en la realidad son los enunciados lingüísticos realizados siempre en el marco de la
+**interacción**, es decir, de la actividad interpersonal. Conocemos el lenguaje como **enacciones** y como
+prácticas, todo lo demás es mera hipótesis.
+La **práctica**, la actividad exteriorizada, la enacción es necesariamente social. Un individuo hace algo
+con el lenguaje, que es percibido por otro individuo Y eso lleva a la **comunicación**, la **interacción**,
+la **cooperación** (o sus contrarios).
+
+Una lingüística basada en la realidad del lenguaje considera el lenguaje como *fruto* de la cognición
+humana. Esa cognición tiene su razón de ser en la actividad. La actividad cognitiva posee un
+componente social ineludible. Las estructuras lingüísticas surgen de las **condiciones socicognitivas**
+–e históricas- de la actividad lingüística centrada en la comunicación. La emergencia de esas
+estructuras debe estudiarse teniendo en cuenta los desarrollos en el estudio de los sistemas
+autoorganizados. Es imprescindible replantear las relaciones entre lo cognitivo y lo social. La
+**variedad lingüística** debe verse en términos semejantes a como se ve la **variedad biológica**. La
+variedad no es un problema, sino el rasgo fundamental del lenguaje: *el punto de partida*.
+
