@@ -22,11 +22,16 @@ prácticamente en todos sus componentes esenciales.
 El **texto** depende del **contexto**, pero los contextos posibles son infinitos y en cada uno de ellos hay
 un número inmenso de elementos. Pero los contextos son cognitivos y la mente elige sólo una parte
 de lo que percibe.
-El **lenguaje** es un producto de la **cognición** y en consecuencia es individual, básicamente
-*“autónomo”*, de funcionamiento interno al individuo y sus productos pueden ser exteriorizados
-(según el *generativismo*, la exteriorización es meramente secundaria).
+El **lenguaje** es: 
++ Un producto de la **cognición** y en consecuencia es individual
++ Básicamente *“autónomo”*
++ De funcionamiento interno al individuo
++ Y sus productos pueden ser exteriorizados
+
+Según el *generativismo*, la exteriorización es meramente secundaria.
 
 Parece evidente que existe un funcionamiento interno de la mente, pero a lo que tenemos acceso es
 a la actividad exteriorizada de la mente.
 En el lenguaje, no tenemos acceso a las estructuras, el *“funcionamiento interno”*, sino a los
 **enunciados**, las exteriorizaciones de esa actividad cognitiva interna, de esas **estructuras internas**.
+
