@@ -95,5 +95,8 @@ Este es uno de los apartados que más importancia le dan hoy en día aquellos qu
 
 Las personas que saben hablar este idioma son muy cotizadas por las empresas, sobre todo aquellas pertenecientes a los sectores de los medios de comunicación, el comercio, las finanzas, las relaciones internacionales, la industria, la educación, o la traducción y la interpretación. Por lo tanto, que aparezca este idioma en tu currículum aumentará tu posibilidad de elección en el ámbito laboral.
 
+# Turismo por paises árabes.
 
+![Isla palmera Dubai] (http://www.guiavacacional.com/i/Palm-Jumeirah-en-Dubai.jpg)
 
+![Hermosa mezquita en Abu dhabi] (http://www.hola.com/imagenes/viajes/2014072572733/top-25-destinos-turisticos-mundo/0-281-705/a_imago_st_030819400037_54998_cordo-a.jpg)
