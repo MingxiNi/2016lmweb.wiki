@@ -36,8 +36,7 @@ En el siglo XV nos encontramos a **Nebrija**, que defiende que de la palabra se 
 
 Desde **Nebrija** hasta **finales del siglo XIX o principios del XX** unos llaman a la parte de la [morfología](https://es.wikipedia.org/wiki/Morfolog%C3%ADa_ling%C3%BC%C3%ADstica) como [analogía](https://es.wikipedia.org/wiki/Analog%C3%ADa#Uso_en_distintos_campos) y otros la consideran como [etimología](https://es.wikipedia.org/wiki/Etimolog%C3%ADa). Los dos conceptos son como la superficie de una oposición que viene de los griegos y que dio lugar a dos posturas frente al enfoque del lenguaje: **los anomalistas frente a los analogistas**. Ocupó un buen número de siglos.
 
-
-
+#**Esta es mi práctica 2 de LMWeb 2016.**
 
 
 
