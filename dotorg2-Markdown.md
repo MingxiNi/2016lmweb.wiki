@@ -102,7 +102,7 @@ La **fonología**, por el contrario, examina cómo funcionan los sonidos en las 
 
    **5.1.El acento**
 
--Aquella sílaba donde recae el acento de una palabra Se denomina _"sílaba tónica"_; por ende, el resto de las sílabas no están acentuadas y reciben el nombre de _"sílabas átonas"_.
+-Aquella sílaba donde recae el acento de una palabra se denomina _"sílaba tónica"_; por ende, el resto de las sílabas no están acentuadas y reciben el nombre de _"sílabas átonas"_.
 
 *` Clases de palabras según el acento:`
 
