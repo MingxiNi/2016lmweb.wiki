@@ -26,7 +26,15 @@ La **morfología** recubre dos grandes zonas de estudio, ambas con considerable 
 
 La historia de la gramática la podemos encontrar [aquí](https://es.wikipedia.org/wiki/Gram%C3%A1tica), pero sin duda hay que aclarar que comienza con el trabajo de los **gramáticos griegos** y llega hasta el *siglo XIX*.
 
+![Gramáticos griegos](http://1.bp.blogspot.com/-XsjOZ9UpsG8/TXA41brZVjI/AAAAAAAAAjY/xV7VdtyWurI/s350/douris%252520tablet.jpeg "grmáticos griegos")
+
 El estudio de la gramática desconectando las clases de palabras unas de otras dura hasta **Apolonio Díscolo**, del que podemos leer más en éste enlace: <https://es.wikipedia.org/wiki/Apolonio_D%C3%ADscolo>.
+
+En el siglo XV nos encontramos a **Nebrija**, que defiende que de la palabra se ocupa `la etimología`y de la frase se ocupa `la sintaxis`.
+
+![Foto de Nebrija](http://www.iglesiapueblonuevo.es/img/historia/nebrija.jpg "Antonio de Nebrija")
+
+Desde **Nebrija** hasta **finales del siglo XIX o principios del XX** unos llaman a la parte de la [morfología](https://es.wikipedia.org/wiki/Morfolog%C3%ADa_ling%C3%BC%C3%ADstica) como [analogía](https://es.wikipedia.org/wiki/Analog%C3%ADa#Uso_en_distintos_campos) y otros la consideran como [etimología](https://es.wikipedia.org/wiki/Etimolog%C3%ADa). Los dos conceptos son como la superficie de una oposición que viene de los griegos y que dio lugar a dos posturas frente al enfoque del lenguaje: **los anomalistas frente a los analogistas**. Ocupó un buen número de siglos.
 
 
 
