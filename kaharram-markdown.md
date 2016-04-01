@@ -1,4 +1,4 @@
-`# La lengua árabe.
+# La lengua árabe.
 
 No es fácil dominar una lengua extranjera viviendo lejos de la sociedad que la practique. De ahí la importancia de la lengua materna y su aporte en la adquisición de otra lengua. El árabe es la quinta lengua más hablada en el mundo (con más de 280 millones de hablantes), siendo el idioma oficial en 23 países, podemos destacar entre otros: Irak, Arabia Saudí, Kuwait, Emiratos Árabes Unidos, Qatar, Egipto, Libia, Chad, Túnez, Argelia, Marruecos…
 ## Influencia del árabe en el español.
@@ -103,6 +103,6 @@ Podemos destacar entre otros lugares las dos imágenes siguientes: la primera se
 
 ![Hermosa mezquita en Abu dhabi] (http://www.hola.com/imagenes/viajes/2014072572733/top-25-destinos-turisticos-mundo/0-281-705/a_imago_st_030819400037_54998_cordo-a.jpg)
 
+# Enlaces externos para más información
 
-
-
+- (https://es.m.wikipedia.org/wiki/%C3%81rabe)
