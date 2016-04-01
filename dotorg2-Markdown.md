@@ -29,7 +29,9 @@ La **fonología**, por el contrario, examina cómo funcionan los sonidos en las 
 
 ####Clasificación de los fonemas.
 
-**1.Fonemas vocálicos**: Apertura/cierre - anterior/posterior.
+**1.Fonemas vocálicos**:
+
+ Apertura/cierre - anterior/posterior.
 
 
 **2.Fonemas consonánticos**: Modo de articulación, lugar de articulación y la actividad de las cuerdas vocales.
@@ -37,9 +39,9 @@ La **fonología**, por el contrario, examina cómo funcionan los sonidos en las 
 **1.1.Fonemas vocálicos.**
 
 
--Existen cinco en español /a/, /e/, /i/, /o/, /u/.
+-Existen cinco en español:  /a/, /e/, /i/, /o/, /u/.
 
-**1.2.Características.**
+**1.2.Rasgos.**
 
 -Grado de apertura y posición de la lengua.
 
@@ -49,3 +51,79 @@ La **fonología**, por el contrario, examina cómo funcionan los sonidos en las 
 
 ***
 
+
+**3.Modo y Punto (lugar) de articulación.**
+
+**3.1. Modo.**
+* Oclusiva.
+* Fricativa.
+* Africada.
+* Nasal.
+* Lateral.
+* Aproximante.
+* Vibrante múltiple (trill).
+* Vibrante simple (flap).
+
+**3.2. Punto de articulación.**
+* Bilabial.
+* Labiodental.
+* Dental.
+* Dento-Alveolar.
+* Alveolar.
+* Post-Alveolar.
+* Pre-Palatal.
+* Palatal.
+* Velar.
+* Uvular.
+* Faringeal.
+* Laringal.
+* Glotal.
+* Epiglotal.
+* Radical.
+* Post-dorsal.
+* Dorsal.
+* Pre-dorsal.
+* Apical.
+* Subapical.
+
+
+**4.Alfabeto Fonético Internacional**.
+
+![AFI](http://images.slideplayer.es/18/6323600/slides/slide_9.jpg)
+
+
+**5.Rasgos suprasegmentales.**
+
+-Los elementos segmentales se denominan rasgos suprasegmentales, el acento y la entonación son simultáneos, superponen a los fonemas.
+
+![Suprasegmentos-Tonos y Acentos.](http://www.proel.org/img/mundo/fonetic3.gif)
+
+   **5.1.El acento**
+
+-Aquella sílaba donde recae el acento de una palabra Se denomina _"sílaba tónica"_; por ende, el resto de las sílabas no están acentuadas y reciben el nombre de _"sílabas átonas"_.
+
+*` Clases de palabras según el acento:`
+
+  -Palabras acentuadas.
+
+  -Palabras inacentuadas.
+
+
+  **5.1.1. Diacríticos.**
+
+ -Los símbolos diacríticos utilizados para modificar los fonemas consonánticos y vocálicos.
+
+
+![Diacríticos.](http://www.proel.org/img/mundo/fonetic1.gif)
+
+  * **5.1.2. Otros Símbolos y Vocales.**
+
+* -En la siguiente tabla se puede ver las articulaciones y las maneras (no en todos los ejemplos) de las consonantes que no usan aire de los pulmones, y los símbolos para los sonidos vocálicos.
+
+![Otros Símbolos y Vocales.](http://www.proel.org/img/mundo/fonetic2.gif)
+
+
+**5.2. La entonación**
+
+
+-La entonación trata de la secuencia de las subidas y bajadas en los tonos producidas en un enunciado, entorno a las sílabas acentuadas y al final de los grupos fónicos.
