@@ -56,6 +56,12 @@ La visión que el mundo árabe estableció en Al Andalus a través de la lengua 
 
 El avance cultural de los musulmanes en algunos campos hizo que se impusieran términos jurídicos que no tenían correspondencia en las estructuras sociales de los cristianos como las palabras: alcalde, alguacil, almojarife... Formas comerciales como almacén, quilate, quintal... La transmisión de técnicas y oficios es patente en alfarero, albéitar, albañil o alarifes que construían alcantarillas. En el ámbito de la agricultura también se impuso el albaricoque, alcachofa, acelga, algarroba, naranja ylimón, que regaban con agua extraída mediante norias de las algibes y albercas, y conducida a los campos y vergeles por excelentes acequias de albañilería.
 
+
+
+Riqueza cultural e histórica
+
+Saber árabe te ayudará a introducirte de pleno en la cultura de estos países; en su historia y forma de vida; en su arte, música y literatura. Sin duda una lengua repleta de curiosidades. Desde obras como ‘Las mil y una noches’ o ‘Simbad el Marino’, hasta danzas propias del Medio Oriente como el chikat o el khaliji. Todas ellas se disfrutan mucho más si se conoce este idioma (todo el mundo sabe que las obras originales pierden en sus traducciones).
+
 ### Glosario de palabras de origen árabe usadas en el español.
 
 * A: aceite, almohada, aceituna, alfombra, aduana, arroz
@@ -83,9 +89,11 @@ El avance cultural de los musulmanes en algunos campos hizo que se impusieran t�
 * Y: yemení
 * Z: zanahoria, zoco, zafío, zoquete, zurrapa, zamacuco-ca
 
+# Su importancia en el ámbito laboral y empresarial.
 
+Este es uno de los apartados que más importancia le dan hoy en día aquellos que estudian esta lengua, por lo tanto cabe destacar que muchos países de Oriente Medio están protagonizando el actual panorama económico mundial. Muchas empresas de los paises árabes, están realizando fuertes inversiones en España y el extranjero; además, muchas empresas españolas e internacionales están interesadas en llevar a cabo negocios con ellos. ¿Y adivina qué? Para todo ello es necesario hablar árabe.
 
-
+Las personas que saben hablar este idioma son muy cotizadas por las empresas, sobre todo aquellas pertenecientes a los sectores de los medios de comunicación, el comercio, las finanzas, las relaciones internacionales, la industria, la educación, o la traducción y la interpretación. Por lo tanto, que aparezca este idioma en tu currículum aumentará tu posibilidad de elección en el ámbito laboral.
 
 
 
