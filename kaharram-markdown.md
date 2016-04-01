@@ -15,7 +15,7 @@ Debido a que el sur de España fue el epicentro de la dominación musulmana, la 
 
 ### El abecedario árabe y las vocales.
 
-El **abecedario árabe**, se compone de *29 consonantes* tal y como podemos ver en la tabla. Dentro de la lengua escrita se compone de 3 únicas vocales: ***a, i*** y ***u***, mientras que si centramos el estudio en la comunicación verbal encontramos más de 3 vocales.
+El **abecedario árabe**, se compone de ***29 consonantes*** tal y como podemos ver en la tabla. Dentro de la lengua escrita se compone de ***3 vocales***: ***a, i*** y ***u***, mientras que si centramos el estudio en la comunicación verbal encontramos más de 3 vocales.
 
 #### Tabla consonantes.
 
