@@ -9,6 +9,8 @@ La **fonología**, por el contrario, examina cómo funcionan los sonidos en las 
 
 ***
 
+***
+
 ###Fonemas y Sonidos.
 ####Conmutación y Oposición.
 
@@ -127,3 +129,45 @@ La **fonología**, por el contrario, examina cómo funcionan los sonidos en las 
 
 
 -La entonación trata de la secuencia de las subidas y bajadas en los tonos producidas en un enunciado, entorno a las sílabas acentuadas y al final de los grupos fónicos.
+
+***
+
+###Aplicaciones de la Fonética.
+
+
+En el sector de la `Lingüística`: la ortofonía, el estudio de segundas lenguas, dotar de alfabetos a las lenguas sin código escrito, etc.
+
+En el sector de la **Medicina** y la **Psicología**: la _logopedia_ y los _trastornos del lenguaje_ ,relacionados con la foniatría y la audiología; específicamente en tratamiento a sordomudos.
+
+En el sector del **Derecho** / **Jurídico-Policial**: la conocida como _fonética/acústica forense_ (identificación de habla, etc.).
+
+En el sector de la Tecnología: las llamadas _tecnologías del habla_ (principalmente síntesis de voz).
+
+#####Principales aplicaciones de la fonética.
+
+
+1. CORRECCIÓN FONÉTICA (sector lingüístico/lingüística computacional): 
+  *  - Propia lengua (locutores, políticos...), Procesos aprendizaje de L2
+  *  - Desarrollo aplicaciones:[`Change Dyslexia`](http://www.changedyslexia.org/)[Luz Rello](https://www.facebook.com/luz.rello)
+
+
+2. REHABILITACIÓN DE TRASTORNOS DE HABLA (sector clínico):
+
+     *   – Disglosia o dislalia orgánica /funcional, Dislexia (fases: diagnóstico y rehabilitación)
+
+
+3. TECNOLOGÍAS DEL HABLA (ámbito técnico):
+   * - Síntesis de habla: Formantes, Articulatoria, Concatenación
+
+   * - Reconocimiento automático de habla: Patrones, `Modelos Acústicos`
+
+4. `FONÉTICA FORENSE` (ámbito judicial)
+
+
+
+
+######ANEXO
+
+¡¡Entra aquí [Dytective](http://dytective.com/)  y juega!! si quieres participar de forma altruista en la investigación de una nueva aplicación que ayudará a detecctar de forma temprana personas dislexicas. Principalmente se necesitan personas diagnosticadas pero es imprescindible también personas que no la padezcan, para comparar las muestras y evaluar las estadísticas para el desarrollo de la aplicación.
+
+¡¡Pincha aquí [Piruletras] (https://itunes.apple.com/es/app/piruletras/id534986729?mt=8) y juega!! si quieres descargar la aplicación/juego para el tratamiento infantil de dislexia.
