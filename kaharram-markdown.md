@@ -1,7 +1,7 @@
 # La lengua árabe.
 
 No es fácil dominar una lengua extranjera viviendo lejos de la sociedad que la practique. De ahí la importancia de la lengua materna y su aporte en la adquisición de otra lengua. El ***árabe*** es la quinta lengua más hablada en el mundo (con más de *280 millones de hablantes*), siendo el *idioma oficial en 23 países*, podemos destacar entre otros: Irak, Arabia Saudita, Kuwait, Emiratos Árabes Unidos, Qatar, Egipto, Libia, Chad, Túnez, Argelia, Marruecos…
-## Influencia del árabe en el español.
+>## Influencia del árabe en el español.
 
 Existe un importante patrimonio de origen árabe en España, en su cultura e idioma. Un patrimonio de carácter histórico cuya más genuina expresión está contenida en el habla y reflejada en la lengua.
 
@@ -13,11 +13,11 @@ Debido a que el sur de España fue el epicentro de la dominación musulmana, la 
 ![Evolución lingüística en la Península Ibérica](https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Evoluci%C3%B3n_ling%C3%BC%C3%ADstica.gif/280px-Evoluci%C3%B3n_ling%C3%BC%C3%ADstica.gif)
 
 
-### El abecedario árabe y las vocales.
+>## El abecedario árabe y las vocales.
 
 El **abecedario árabe**, se compone de ***29 consonantes*** tal y como podemos ver en la tabla. Dentro de la lengua escrita se compone de ***3 vocales***: ***a, i*** y ***u***, mientras que si centramos el estudio en la comunicación verbal encontramos más de 3 vocales.
 
-#### Tabla consonantes.
+### Tabla consonantes.
 
 |LETRA|ESCRITURA|
 |:--------|:----------:|
@@ -51,13 +51,13 @@ El **abecedario árabe**, se compone de ***29 consonantes*** tal y como podemos 
 |ي|  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lettre_28_y%C3%A2%27.gif/30px-Lettre_28_y%C3%A2%27.gif)|
 
 
-## Historia y cultura árabe.
+>## Historia y cultura árabe.
 
 La visión que el mundo árabe estableció en Al Andalus a través de *la lengua afectó no sólo a los musulmanes sino a todos los habitantes de la península.* La huella de esa forma de vivir, que fue la norma durante casi un milenio persiste aún hoy en día. Teniendo en cuenta la diferencia de nivel cultural entre cristianos y musulmanes durante la Edad Media, resulta lógico pensar que las palabras que expresaban determinadas técnicas, objetos y situaciones que no existían entre los cristianos, fuesen asimiladas por éstos directamente, ya que no podían ser traducidas.
 
 **El avance cultural de los musulmanes** en algunos campos hizo que se impusieran *términos jurídicos* que no tenían correspondencia en las estructuras sociales de los cristianos como las palabras: *alcalde, alguacil, almojarife...* Formas comerciales como almacén, quilate, quintal... La transmisión de técnicas y oficios es patente en *alfarero, albéitar, albañil o alarifes* que construían alcantarillas. *En el ámbito de la agricultura* también se impuso el *albaricoque, alcachofa, acelga, algarroba, naranja ylimón,* que regaban con agua extraída mediante norias de las algibes y albercas, y conducida a los campos y vergeles por excelentes acequias de albañilería.
 
-## Riqueza cultural e histórica
+>## Riqueza cultural e histórica
 
 Saber árabe te ayudará a introducirte de pleno en la cultura de estos países; en su historia y forma de vida; en su arte, música y literatura. Sin duda una lengua repleta de curiosidades. Desde obras como ‘Las mil y una noches’ o ‘Simbad el Marino’, hasta danzas propias del Medio Oriente como el chikat o el khaliji. Todas ellas se disfrutan mucho más si se conoce este idioma (todo el mundo sabe que las obras originales pierden en sus traducciones).
 
@@ -88,7 +88,7 @@ Saber árabe te ayudará a introducirte de pleno en la cultura de estos países;
 * Y: yemení
 * Z: zanahoria, zoco, zafío, zoquete, zurrapa, zamacuco-ca
 
-# Su importancia en el ámbito laboral y empresarial.
+>## Su importancia en el ámbito laboral y empresarial.
 
 Este es uno de los apartados que más importancia le dan hoy en día aquellos que estudian esta lengua, por lo tanto cabe destacar que muchos países de Oriente Medio están protagonizando el actual panorama económico mundial. Muchas empresas de los paises árabes, están realizando fuertes inversiones en España y el extranjero; además, muchas empresas españolas e internacionales están interesadas en llevar a cabo negocios con ellos. ¿Y adivina qué? Para todo ello es necesario hablar árabe.
 
