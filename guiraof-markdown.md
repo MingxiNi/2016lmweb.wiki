@@ -1,3 +1,4 @@
+# La palabra "palabra"
 Existe una definición tradicional de la palabra “palabra” atendiendo a los criterios fonológicos y ortográficos\:
 
 >*Unidad fónica entre dos pausas, delante y detrás cada una de ellas, que en la escritura se visualizan por medio de espacios en blanco\.* 
@@ -6,17 +7,17 @@ Esta definición no es especializada, por lo que genera numerosos problemas de a
 
 **1. Problemas de aplicación en algunas lenguas naturales** 
 
-a) **Las lenguas de escritura continua,** normalmente antiguas como el latín o el griego clásico, que no usan espacios\.
+**a) Las lenguas de escritura continua,** normalmente antiguas como el latín o el griego clásico, que no usan espacios\.
  
-b) **La fluctuación en la escritura,** ya que en algunas lenguas existen varias maneras de escribir una palabra\. 
+**b) La fluctuación en la escritura,** ya que en algunas lenguas existen varias maneras de escribir una palabra\. 
 
->ejemplo\:
+>ejemplo \:
 >> *así mismo o asimismo* 
 
 
-c) **Palabras que se separan,** que existen en algunas lenguas y se colocan en distintos lugares en la oración\. 
+**c) Palabras que se separan,** que existen en algunas lenguas y se colocan en distintos lugares en la oración\. 
 
->ejemplo 
+>ejemplo \: 
 >>alemán: *einladen* \(invitar\)  *Wir laden Sie herzlich ein* 
 
 **2. Problemas morfosintácticos de delimitación de la palabra en el discurso**
