@@ -97,6 +97,8 @@ Las personas que saben hablar este idioma son muy cotizadas por las empresas, so
 
 # Turismo por paises árabes.
 
+Podemos destacar entre otros lugares las dos imágenes siguientes: la primera se corresponde con la famosa ***Isla Palmera*** localizada en **Dubai**, y la segunda es una de las ***mezquitas*** más famosas que hay **en Abu Dhabi.**
+
 ![Isla palmera Dubai] (http://www.guiavacacional.com/i/Palm-Jumeirah-en-Dubai.jpg)
 
 ![Hermosa mezquita en Abu dhabi] (http://www.hola.com/imagenes/viajes/2014072572733/top-25-destinos-turisticos-mundo/0-281-705/a_imago_st_030819400037_54998_cordo-a.jpg)
