@@ -2,7 +2,7 @@
 
 ![EL DISCURSO](http://www.cognomatica.org/wp-content/uploads/2013/10/palabras.gif)
 
-Un discurso es en realidad un texto que puede ser escrito u oral. Existe una rama de la lingüística que secentra en el análisis del discurso. No consiste solamente en un análisis lingüístico o descriptivo, ya que presta especial antención a lo que hay en el lenguaje, más allá de la oración o de los enunciados.
+Un discurso es en realidad un texto que puede ser escrito u oral. Existe una rama de la lingüística que se centra en el análisis del discurso. No consiste solamente en un análisis lingüístico o descriptivo, ya que presta especial atención a lo que hay en el lenguaje, más allá de la oración o de los enunciados.
 
 Los elementos fundamentales en principio en el análisis del discurso son:
 
