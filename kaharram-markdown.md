@@ -1,7 +1,6 @@
 # La lengua árabe.
 
-No es fácil dominar una lengua extranjera viviendo lejos de la sociedad que la practique.De ahí la importancia de la lengua materna y su aporte en la adquisición de otra lengua. El árabe es una de las lenguas oficiales de la Organización de Naciones Unidas más hablado en el mundo, siendo el idioma oficial en 23 países.
-
+No es fácil dominar una lengua extranjera viviendo lejos de la sociedad que la practique. De ahí la importancia de la lengua materna y su aporte en la adquisición de otra lengua. El árabe es la quinta lengua más hablada en el mundo (con más de 280 millones de hablantes), siendo el idioma oficial en 23 países, podemos destacar entre otros: Irak, Arabia Saudí, Kuwait, Emiratos Árabes Unidos, Qatar, Egipto, Libia, Chad, Túnez, Argelia, Marruecos…
 ## Influencia del árabe en el español.
 
 Existe un importante patrimonio de origen árabe en España, en su cultura e idioma. Un patrimonio de carácter histórico cuya más genuina expresión está contenida en el habla y reflejada en la lengua.
