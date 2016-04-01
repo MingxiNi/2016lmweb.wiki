@@ -4,6 +4,8 @@ No es fácil dominar una lengua extranjera viviendo lejos de la sociedad que la 
 
 ## Influencia del árabe en el español.
 
+Existe un importante patrimonio de origen árabe en España, en su cultura e idioma. Un patrimonio de carácter histórico cuya más genuina expresión está contenida en el habla y reflejada en la lengua.
+
 El árabe ha **influido** bastante sobre el español, especialmente en *el nivel léxico*, debido a la extensa presencia arabófona en Hispania. A pesar de su influencia en el léxico la estructura romance del idioma nunca ha cambiado.
 
 Debido a que el sur de España fue el epicentro de la dominación musulmana, la influencia del mozárabe y del árabe es evidentemente más sensible en las lenguas y dialectos (o formas dialectales) meridionales del español peninsular que en los dialectos norteños.
@@ -47,5 +49,44 @@ El **abecedario árabe**, se compone de *29 consonantes* tal y como podemos ver 
 |ه|  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Lettre_26_h%C3%A2%27.gif/30px-Lettre_26_h%C3%A2%27.gif)|
 |و|  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Lettre_27_w%C3%A2w.gif/30px-Lettre_27_w%C3%A2w.gif)|
 |ي|  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lettre_28_y%C3%A2%27.gif/30px-Lettre_28_y%C3%A2%27.gif)|
+
+
+## Historia y cultura árabe.
+
+La visión que el mundo árabe estableció en Al Andalus a través de la lengua afectó no sólo a los musulmanes sino a todos los habitantes de la península. La huella de esa forma de vivir, que fue la norma durante casi un milenio persiste aún hoy en día. Teniendo en cuenta la diferencia de nivel cultural entre cristianos y musulmanes durante la Edad Media, resulta lógico pensar que las palabras que expresaban determinadas técnicas, objetos y situaciones que no existían entre los cristianos, fuesen asimiladas por éstos directamente, ya que no podían ser traducidas.
+
+El avance cultural de los musulmanes en algunos campos hizo que se impusieran términos jurídicos que no tenían correspondencia en las estructuras sociales de los cristianos como las palabras: alcalde, alguacil, almojarife... Formas comerciales como almacén, quilate, quintal... La transmisión de técnicas y oficios es patente en alfarero, albéitar, albañil o alarifes que construían alcantarillas. En el ámbito de la agricultura también se impuso el albaricoque, alcachofa, acelga, algarroba, naranja ylimón, que regaban con agua extraída mediante norias de las algibes y albercas, y conducida a los campos y vergeles por excelentes acequias de albañilería.
+
+### Glosario de palabras de origen árabe usadas en el español.
+
+* A: aceite, almohada, aceituna, alfombra, aduana, arroz
+* B: baño, barrio, bata, balde, baza, bellota
+* C: café, cifra, chaleco, chisme, cequia, cohol
+* D: dado, daga, diván, dante, destartalado-da, dinar
+* E: escabeche, elixir, elche, embarazar, engarzar, escaque
+* F: fideo, foz, falagar, faquir, farda, fulano-na
+* G: granadí, galima, guarismo, gabán, gandul-la, garroba
+* H: hola, harén, hachís, hazaña, hasta, harma
+* I: imam, islam, imela
+* J: jinete, jirafa, jarra, judía, jota, joroba
+* K: kermes
+* L: laúd, limón, lima, laca, leila, latón
+* M: meca, marroquí, mazmorra, mezquino, mezquita, muslim o muslime
+* N: nácar, nácara, nuca, noria, naranja, nazarí
+* O: olé, ojalá, otomano, olíbano, orzaga
+* P: paraíso
+* Q: quintal, quiosco, quilate
+* R: rehén, rabal, rasmia, rubia, ronda, rincón
+* S: sandía, serafín, sultán, sorbete, saharaui, siroco
+* T: tabique, taza, tambor, talco, taifa, tarima
+* U: ulema
+* V: valija, valí, visir
+* Y: yemení
+* Z: zanahoria, zoco, zafío, zoquete, zurrapa, zamacuco-ca
+
+
+
+
+
 
 
