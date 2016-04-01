@@ -105,7 +105,7 @@ Podemos destacar entre otros lugares las dos imágenes siguientes: la primera se
 
 # Enlaces externos para más información
 
-+ https://es.m.wikipedia.org/wiki/%C3%81rabe
-+ [Alfabeto árabe](https://es.m.wikipedia.org/wiki/Alfabeto_%C3%A1rabe)
+> https://es.m.wikipedia.org/wiki/%C3%81rabe
+> [Alfabeto árabe](https://es.m.wikipedia.org/wiki/Alfabeto_%C3%A1rabe)
 
 ***Esta es mi práctica 2 de LMWeb 2016.***
