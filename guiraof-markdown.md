@@ -81,4 +81,4 @@ Los procesos de formación de nuevas palabras a partir de palabras ya existentes
 >ejemplos\:
 >>*nada, traje*
 
-                ![](https://comentariotextosselectividad.wikispaces.com/file/view/Homonimia4.png/532988892/Homonimia4.png)
+![](https://comentariotextosselectividad.wikispaces.com/file/view/Homonimia4.png/532988892/Homonimia4.png)
