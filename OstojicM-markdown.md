@@ -9,3 +9,11 @@ El serbio es el idioma oficial de la República de Serbia, de Montenegro y de Bo
 
 ### Dialectos
 Los principales dialectos del serbio son el štokavski y el torlački. La lengua literaria está basada en el dialecto štokavski.
+
+
+## **Alfabeto cirílico serbio**
+El alfabeto cirílico serbio (Azbuka) tiene treinta letras cirílicas, correspondiendo a cada una un sonido.
+
+## Caracteres
+El siguiente cuadro muestra las formas mayúsculas y minúsculas del alfabeto cirílico serbio.
+![](https://upload.wikimedia.org/wikipedia/commons/1/1b/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B5_%D1%9B%D0%B8%D1%80%D0%B8%D0%BB%D0%B8%D1%86%D0%B5.png)
