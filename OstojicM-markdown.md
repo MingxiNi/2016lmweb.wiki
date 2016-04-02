@@ -38,8 +38,14 @@ El siguiente cuadro muestra las formas mayúsculas y minúsculas del alfabeto ci
 *     Te amo: волим тe, volim te (vólim te).
 
 # _**Los 5 principales destinos turísticos en Serbia**_
-* **Belgrado**  ![](https://media-cdn.tripadvisor.com/media/photo-s/01/74/37/83/kalemegdan-view.jpg)
+* **Belgrado**![](https://media-cdn.tripadvisor.com/media/photo-s/01/74/37/83/kalemegdan-view.jpg)
 
 * **Fortaleza de Kalemegdan** ![](http://somosviajeros.com/blog/wp-content/uploads/2012/10/Kalemegdan-fortress-by-night.jpg)
 
 * **Plaza en Novi Sad**![](http://somosviajeros.com/blog/wp-content/uploads/2012/10/Novi-Sad-ciudad-550x365.jpg)
+
+* **Parque nacional de djerdap y la Puerta del Hierro**
+![](http://somosviajeros.com/blog/wp-content/uploads/2012/10/Iron-gate-550x369.jpg)
+
+* **Kopaonik estación invernal en serbia** 
+![](http://somosviajeros.com/blog/wp-content/uploads/2012/10/Kopaonik-550x413.jpg)
