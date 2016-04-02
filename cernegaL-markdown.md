@@ -1,4 +1,5 @@
-# **Algunos usos de la [coma](http://lema.rae.es/dpd/srv/search?id=V1EqcYbX4D61AWBBrd)**
+# **Usos de la [coma](http://lema.rae.es/dpd/srv/search?id=V1EqcYbX4D61AWBBrd)**
+Aquí resumo algunos de los usos más comunes de la coma, tomados de la página oficial del diccionario de la Real Academia Española.
 ## ***Para separar o aislar elementos u oraciones dentro de un mismo enunciado***: 
 - la coma separa los elementos de una enumeración, siempre que estos no sean complejos y ya contengan comas en su expresión, pues, en ese caso, se utiliza el punto y coma. Cuando la enumeración es completa o exhaustiva, el último elemento va introducido por una conjunción (*y, e, o, u, ni*), delante de la cual no debe escribirse coma. Si la enumeración es incompleta, no se escribe conjunción alguna ante el último término, sino coma. La enumeración puede cerrarse con *etcétera* (o su abreviatura *etc.*) o con puntos suspensivos.
 - Se separan mediante comas los miembros gramaticalmente equivalentes dentro de un mismo enunciado. Al igual que en el caso anterior, si el último de los miembros va introducido por una conjunción (*y, e, o, u, ni*), no se escribe coma delante de esta.
