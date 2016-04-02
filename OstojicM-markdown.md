@@ -37,5 +37,9 @@ El siguiente cuadro muestra las formas mayúsculas y minúsculas del alfabeto ci
 *     Mi amiga serbia: моja другарица српкиња, moja drugarica srpkiǌa (móia drugáritsa sŕpkiña).
 *     Te amo: волим тe, volim te (vólim te).
 
+# _**Los 5 principales destinos turísticos en Serbia**_
+* **Belgrado**  ![](https://media-cdn.tripadvisor.com/media/photo-s/01/74/37/83/kalemegdan-view.jpg)
 
+* **Fortaleza de Kalemegdan** ![](http://somosviajeros.com/blog/wp-content/uploads/2012/10/Kalemegdan-fortress-by-night.jpg)
 
+* **Plaza en Novi Sad**![](http://somosviajeros.com/blog/wp-content/uploads/2012/10/Novi-Sad-ciudad-550x365.jpg)
