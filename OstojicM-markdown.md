@@ -51,3 +51,13 @@ El siguiente cuadro muestra las formas mayúsculas y minúsculas del alfabeto ci
 
 * **Fortaleza de Petrovaradin en Novi Sad**
 ![](http://somosviajeros.com/blog/wp-content/uploads/2012/10/Novi-Sad-Fortaleza-de-Petrovaradin-550x366.jpg)
+
+# **Enlaces externos para más información**
+* http://es.serbia.travel/
+*  https://www.tripadvisor.es/Tourism-g294472-Belgrade-Vacations.html
+
+
+Esta es mi práctica 2 de LMWeb 2016.
+
+
+
