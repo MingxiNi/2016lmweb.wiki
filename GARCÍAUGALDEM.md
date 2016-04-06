@@ -41,3 +41,5 @@ La [**metáfora**](https://es.wikipedia.org/wiki/Metáfora) tiene un especial in
 ### La Metonimia
 
 La [**metonimia**](https://es.wikipedia.org/wiki/Metonimia) también es importante. Esta es vista como un fenómeno conceptual más que lingüístico. En la metonimia conceptual, se hace referencia a una entidad determinada que sirve simplemente como elemento que permite acceder a otra entidad distinta con la que se relaciona. 
+
+Esta es mi práctica 2 de LMWeb 2016.
